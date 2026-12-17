@@ -12,3 +12,14 @@ Pictures for George's Random Animal widget on iPhone.
 6. Light
 
 Each picture is 751 x 855 pixels, a cut-out with a clear background, in the same frame as the others.
+
+`whale/` holds a realistic humpback whale, rendered in Blender, in six layers:
+
+1. Form
+2. Relief: throat grooves, knobs, blowholes
+3. Skin colour
+4. Scars and stains
+5. Barnacles, eyes, wet skin
+6. Light
+
+Each picture is 1000 x 475 pixels, a cut-out with a clear background, in the same frame as the others.
