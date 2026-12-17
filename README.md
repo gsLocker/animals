@@ -24,4 +24,15 @@ Each picture is 751 x 855 pixels, a cut-out with a clear background, in the same
 
 Each picture is 1000 x 475 pixels, a cut-out with a clear background, in the same frame as the others.
 
+`eagle/` holds a realistic bald eagle in its strike pose, rendered in Blender, in six layers:
+
+1. Form
+2. Plumage map
+3. Body feathers
+4. Flight and tail feathers
+5. Beak, eyes, feet
+6. Light
+
+Each picture is 890 x 922 pixels, a cut-out with a clear background, in the same frame as the others.
+
 `background/liquid-metal.jpg` is the green liquid-metal card the animals stand on, rendered in Blender, 930 x 1560 pixels.
