@@ -35,7 +35,7 @@ Each picture is 1000 x 475 pixels, a cut-out with a clear background, in the sam
 
 Each picture is 890 x 922 pixels, a cut-out with a clear background, in the same frame as the others.
 
-`crocodile/` holds a realistic American crocodile with its mouth open, rendered in Blender, in six layers:
+`crocodile/` holds a realistic American crocodile with its mouth closed, rendered in Blender, in six layers:
 
 1. Form
 2. Scale map
@@ -44,7 +44,7 @@ Each picture is 890 x 922 pixels, a cut-out with a clear background, in the same
 5. Teeth, eyes, claws
 6. Light
 
-Each picture is 1000 x 491 pixels, a cut-out with a clear background, in the same frame as the others.
+Each picture is 1000 x 512 pixels, a cut-out with a clear background, in the same frame as the others.
 
 `originals/` holds the full files for each animal as made: the full-size pictures, the six layers, and the Blender source scripts.
 
