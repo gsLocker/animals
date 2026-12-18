@@ -46,6 +46,17 @@ Each picture is 676 x 700 pixels, a cut-out with a clear background, in the same
 
 Each picture is 700 x 358 pixels, a cut-out with a clear background, in the same frame as the others.
 
+`orca/` holds a realistic orca, rendered in Blender, in six layers:
+
+1. Form
+2. Relief
+3. Skin colour
+4. Scars
+5. Eyes and wet skin
+6. Light
+
+Each picture is 700 x 423 pixels, a cut-out with a clear background, in the same frame as the others.
+
 `originals/` holds the full files for each animal as made: the full-size pictures, the six layers, and the Blender source scripts.
 
 `background/liquid-metal.jpg` is the green liquid-metal card the animals stand on, rendered in Blender, 600 x 1006 pixels.
