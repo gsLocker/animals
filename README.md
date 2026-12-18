@@ -11,7 +11,7 @@ Pictures for George's Random Animal widget on iPhone.
 5. Eyes, nose, whiskers, claws
 6. Light
 
-Each picture is 751 x 855 pixels, a cut-out with a clear background, in the same frame as the others.
+Each picture is 615 x 700 pixels, a cut-out with a clear background, in the same frame as the others.
 
 `whale/` holds a realistic humpback whale, rendered in Blender, in six layers:
 
@@ -22,7 +22,7 @@ Each picture is 751 x 855 pixels, a cut-out with a clear background, in the same
 5. Barnacles, eyes, wet skin
 6. Light
 
-Each picture is 1000 x 475 pixels, a cut-out with a clear background, in the same frame as the others.
+Each picture is 700 x 332 pixels, a cut-out with a clear background, in the same frame as the others.
 
 `eagle/` holds a realistic bald eagle in its strike pose, rendered in Blender, in six layers:
 
@@ -33,7 +33,7 @@ Each picture is 1000 x 475 pixels, a cut-out with a clear background, in the sam
 5. Beak, eyes, feet
 6. Light
 
-Each picture is 890 x 922 pixels, a cut-out with a clear background, in the same frame as the others.
+Each picture is 676 x 700 pixels, a cut-out with a clear background, in the same frame as the others.
 
 `crocodile/` holds a realistic American crocodile with its mouth closed, rendered in Blender, in six layers:
 
@@ -44,8 +44,8 @@ Each picture is 890 x 922 pixels, a cut-out with a clear background, in the same
 5. Teeth, eyes, claws
 6. Light
 
-Each picture is 1000 x 512 pixels, a cut-out with a clear background, in the same frame as the others.
+Each picture is 700 x 358 pixels, a cut-out with a clear background, in the same frame as the others.
 
 `originals/` holds the full files for each animal as made: the full-size pictures, the six layers, and the Blender source scripts.
 
-`background/liquid-metal.jpg` is the green liquid-metal card the animals stand on, rendered in Blender, 930 x 1560 pixels.
+`background/liquid-metal.jpg` is the green liquid-metal card the animals stand on, rendered in Blender, 600 x 1006 pixels.
